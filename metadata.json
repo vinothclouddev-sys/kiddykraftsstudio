@@ -1,0 +1,5 @@
+{
+  "name": "KiddyKrafts Try-On",
+  "description": "AI-powered baby and kids clothing virtual try-on application using Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
